@@ -1,0 +1,37 @@
+{
+  "name": "Projects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "rsbuild preview",
+    "test": "rstest",
+    "test:watch": "rstest --watch",
+    "lint": "rslint src",
+    "build:dev": "rsbuild build --mode development",
+    "build:staging": "rsbuild build --mode staging",
+    "build:prod": "rsbuild build --mode production",
+    "start:dev": "rsbuild dev --mode development",
+    "start:staging": "rsbuild dev --mode staging",
+    "start:prod": "rsbuild dev --mode production",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.7.1",
+    "@rsbuild/plugin-react": "^1.4.2",
+    "@rslint/core": "^0.4.2",
+    "@rstest/core": "^0.7.8",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "happy-dom": "^20.0.11",
+    "husky": "^9.1.7",
+    "typescript": "^5.9.3"
+  }
+}

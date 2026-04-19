@@ -1,0 +1,4 @@
+npx rslint src 
+
+
+# npm test
